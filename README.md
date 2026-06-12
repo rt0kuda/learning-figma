@@ -4,6 +4,11 @@ Figma初心者向けの日本語学習サイトです。Figmaの基本用語、�
 
 最終目標は、Webページを公開して月2万円の収益化を目指すことです。収益化は、PDF教材、Figma練習テンプレート、アフィリエイトリンクを中心にし、個別レッスンや画面添削などの手作業サービスは扱いません。
 
+## Published Site
+
+- GitHub repository: https://github.com/rt0kuda/learning-figma
+- GitHub Pages: https://rt0kuda.github.io/learning-figma/
+
 ## Main Requirements
 
 - ドキュメント索引: `_docs/00_index.md`
@@ -74,11 +79,11 @@ Then open:
 http://127.0.0.1:8766/index.html
 ```
 
-## Before Publishing
+## Publication Settings
 
-Update these constants in `build_visual_guide.py`:
+These constants in `build_visual_guide.py` control production links:
 
-- `SITE_URL`
+- `SITE_URL`: set to `https://rt0kuda.github.io/learning-figma/`
 - `CONTACT_EMAIL`
 - `STARTER_PRODUCT_URL`
 - `BUNDLE_PRODUCT_URL`

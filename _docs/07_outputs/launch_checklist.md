@@ -8,9 +8,9 @@
 
 ## Before Publishing
 
-- Replace `SITE_URL = "https://example.com/"` in `build_visual_guide.py` with the production URL.
+- Done: `SITE_URL` is set to `https://rt0kuda.github.io/learning-figma/`.
+- Done: Static files are hosted with GitHub Pages.
 - Replace `CONTACT_EMAIL = "hello@example.com"` with a real contact address.
-- Decide where to host the static files: Cloudflare Pages, Netlify, Vercel, or GitHub Pages.
 - Confirm whether externally referenced Figma Help Center images are acceptable for the intended publication. For safer long-term operation, replace them with original screenshots or original diagrams.
 - Create `og-image.png` before sharing on social media.
 

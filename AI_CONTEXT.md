@@ -52,10 +52,11 @@
 - On 2026-05-23, the generated site was updated to match the monetization design: `index.html` now includes a 5-minute starter tutorial, term cards link to related practice, the main CTA uses starter/bundle/drill language, `free-checklist.html` includes completion and stumbling diagnosis, and `products.html` includes a product comparison table with starter, bundle, and practice drill products.
 - Later on 2026-05-23, the project folder was renamed from `figma-beginner-words` to `学習-Figmaサイト` at the user's request.
 - On 2026-05-25, the project folder was renamed from `学習-Figmaサイト` to `学習-Figma` at the user's request.
+- On 2026-06-12, the project was pushed to GitHub at `https://github.com/rt0kuda/learning-figma` and deployed with GitHub Pages at `https://rt0kuda.github.io/learning-figma/`. `SITE_URL` is set to the GitHub Pages URL.
 
 ## Likely Next Steps
 
 - Review the visual HTML in a browser and adjust layout, typography, or Japanese wording as needed.
 - Complete the PDF manuscript and decide the printable page layout.
 - Register the starter kit, main bundle, and practice drill on an external sales service, then replace `STARTER_PRODUCT_URL`, `BUNDLE_PRODUCT_URL`, and `PRACTICE_PRODUCT_URL`.
-- Replace `AFFILIATE_*_URL`, `SITE_URL`, and `CONTACT_EMAIL` before publishing.
+- Replace `AFFILIATE_*_URL` and `CONTACT_EMAIL` before serious public promotion.
