@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rt0kuda.github.io/learning-figma/sitemap.xml

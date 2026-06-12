@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+  <rect width="1000" height="560" fill="#f6f7fb"/>
+  <text x="40" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172033">Prototype</text>
+  <text x="40" y="92" font-family="Arial, sans-serif" font-size="16" fill="#5f6b7a">画面同士をつないで、クリックしたら次の画面へ移動する動きを作ります。</text>
+  <rect x="90" y="145" width="255" height="330" rx="26" fill="#ffffff" stroke="#d7dce5"/>
+  <text x="135" y="198" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#172033">Login</text>
+  <rect x="125" y="252" width="185" height="44" rx="12" fill="#eef1ff"/>
+  <rect x="125" y="318" width="185" height="54" rx="16" fill="#635bff"/>
+  <text x="188" y="352" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Login</text>
+  <circle cx="337" cy="345" r="10" fill="#38bdf8"/>
+  <rect x="655" y="145" width="255" height="330" rx="26" fill="#ffffff" stroke="#d7dce5"/>
+  <text x="700" y="198" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#172033">Home</text>
+  <rect x="690" y="245" width="185" height="88" rx="20" fill="#ecfdf5"/>
+  <rect x="690" y="356" width="185" height="42" rx="12" fill="#d1fae5"/>
+  <circle cx="655" cy="345" r="10" fill="#38bdf8"/>
+  <path d="M348 345 C455 345, 535 345, 644 345" fill="none" stroke="#38bdf8" stroke-width="5"/>
+  <path d="M628 333 L647 345 L628 357" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="405" y="275" width="190" height="52" rx="16" fill="#ffffff" stroke="#38bdf8"/>
+  <text x="427" y="308" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#0f7490">On click → Home</text>
+</svg>
